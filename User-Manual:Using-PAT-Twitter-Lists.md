@@ -10,7 +10,7 @@ A PAT-Twitter list is a curated group of Twitter users that can also display add
 1. Enter the name of your list, a short description of the list, and select if you want the list to be private (only accessible to you) or public (anyone can subscribe to the list).
 1. Click **Save list.**
 
-### To subscribe to an existing a list:
+### To subscribe to an existing PAT List:
 
 1. Download the public list you want from the facilitator where it is hosted OR receive a private list file directly from a friend. 
 1. Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 

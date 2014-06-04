@@ -4,28 +4,26 @@ A PAT-Twitter list is a curated group of Twitter users that can also display add
 
 ### To create a list:
 
-1. Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
+Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
 
-![](https://i.imgur.com/yoFbl8R.png)
+Click **Create new PAT Twitter List**
 
-2. Click **Create new PAT Twitter List**
+Enter the name of your list, a short description of the list, and select if you want the list to be private (only accessible to you) or public (anyone can subscribe to the list).
 
-3. Enter the name of your list, a short description of the list, and select if you want the list to be private (only accessible to you) or public (anyone can subscribe to the list).
-
-4. Click **Save list.**
+Click **Save list.**
 
 ### To subscribe to an existing a list:
 
-1. Download the public list you want from the facilitator where it is hosted OR receive a private list file directly from a friend. 
+Download the public list you want from the facilitator where it is hosted OR receive a private list file directly from a friend. 
 
-2. Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
+Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
 
-3. Click **Create new PAT Twitter List**.
+Click **Create new PAT Twitter List**.
 
-4. Select the **Import from file** tab.
+Select the **Import from file** tab.
 
-5. Click **Choose file** and select the PAT-Twitter list file you want to import. (The file should end in .json)
+Click **Choose file** and select the PAT-Twitter list file you want to import. (The file should end in .json)
 
-6. Click **Save list**.
+Click **Save list**.
 
-7. To update an imported list, click **Refresh from Predator Alert Tool server**. Lists will not refresh automatically.
+To update an imported list, click **Refresh from Predator Alert Tool server**. Lists will not refresh automatically.

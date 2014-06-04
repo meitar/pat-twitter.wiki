@@ -2,7 +2,7 @@ A PAT-Twitter list is a curated group of Twitter users that can also display add
 
 > **Note:** PAT-Twitter lists can be either public or private. **Public lists** are permanent public records. They can be subscribed to by any user who has access to the facilitator (or "server") where they are hosted. **Private lists** exist only on your computer, unless you share them directly with others (such as via e-mail). Not even Twitter admins can see them.
 
-## To create a list:
+### To create a list:
 
 1. Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
 
@@ -14,6 +14,18 @@ A PAT-Twitter list is a curated group of Twitter users that can also display add
 
 4. Click **Save list.**
 
-## To import a list:
+### To subscribe to an existing a list:
 
-1. If you have received a PAT-Twitter list from a friend or downloaded it from a facilitator, you can subscribe by importing it 
+1. Download the public list you want from the facilitator where it is hosted OR receive a private list file directly from a friend. 
+
+2. Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
+
+3. Click **Create new PAT Twitter List**.
+
+4. Select the **Import from file** tab.
+
+5. Click **Choose file** and select the PAT-Twitter list file you want to import. (The file should end in .json)
+
+6. Click **Save list**.
+
+7. To update an imported list, click **Refresh from Predator Alert Tool server**. Lists will not refresh automatically.

@@ -5,6 +5,7 @@ A PAT-Twitter list is a curated group of Twitter users that can also display add
 ### To create a list:
 
 1. Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
+![](https://i.imgur.com/yoFbl8R.png)
 1. Click **Create new PAT Twitter List**
 1. Enter the name of your list, a short description of the list, and select if you want the list to be private (only accessible to you) or public (anyone can subscribe to the list).
 1. Click **Save list.**

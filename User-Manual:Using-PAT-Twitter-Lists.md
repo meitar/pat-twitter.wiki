@@ -4,26 +4,17 @@ A PAT-Twitter list is a curated group of Twitter users that can also display add
 
 ### To create a list:
 
-Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
-
-Click **Create new PAT Twitter List**
-
-Enter the name of your list, a short description of the list, and select if you want the list to be private (only accessible to you) or public (anyone can subscribe to the list).
-
-Click **Save list.**
+1. Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
+1. Click **Create new PAT Twitter List**
+1. Enter the name of your list, a short description of the list, and select if you want the list to be private (only accessible to you) or public (anyone can subscribe to the list).
+1. Click **Save list.**
 
 ### To subscribe to an existing a list:
 
-Download the public list you want from the facilitator where it is hosted OR receive a private list file directly from a friend. 
-
-Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
-
-Click **Create new PAT Twitter List**.
-
-Select the **Import from file** tab.
-
-Click **Choose file** and select the PAT-Twitter list file you want to import. (The file should end in .json)
-
-Click **Save list**.
-
-To update an imported list, click **Refresh from Predator Alert Tool server**. Lists will not refresh automatically.
+1. Download the public list you want from the facilitator where it is hosted OR receive a private list file directly from a friend. 
+1. Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
+1. Click **Create new PAT Twitter List**.
+1. Select the **Import from file** tab.
+1. Click **Choose file** and select the PAT-Twitter list file you want to import. (The file should end in .json)
+1. Click **Save list**.
+1. To update an imported list, click **Refresh from Predator Alert Tool server**. Lists will not refresh automatically.

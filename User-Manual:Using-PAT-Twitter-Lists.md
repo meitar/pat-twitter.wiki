@@ -4,7 +4,7 @@ A PAT-Twitter list is a curated group of Twitter users that can also display add
 
 ### To create a list:
 
-1. Go to [your Lists page](https://twitter.com/lists). This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
+1. Go to [your Lists page](https://twitter.com/lists). This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats.  
 ![](https://i.imgur.com/yoFbl8R.png)
 1. Click **Create new PAT Twitter List**
 1. Enter the name of your list, a short description of the list, and select if you want the list to be private (only accessible to you) or public (anyone can subscribe to the list).
@@ -16,14 +16,17 @@ A PAT-Twitter list is a curated group of Twitter users that can also display add
 1. Go to your Lists page. This can be done via the **gear icon** drop down menu in the top right navigation bar or by clicking on the "**PAT Lists**" link in your dashboard stats. 
 1. Click **Create new PAT Twitter List**.
 1. Select the **Import from file** tab.
-1. Click **Choose file** and select the PAT-Twitter list file you want to import. (The file should end in .json)
-1. Click **Save list**.
+1. Click **Choose file** and select the PAT-Twitter list file you want to import. (The file should end in `.json`.)
+1. Click **Save list**.  
+![Screenshot with steps marked.](http://i.imgur.com/IUs9eNe.png)
 1. To update an imported list, click **Refresh from Predator Alert Tool server**. Lists will not refresh automatically.
 
 ### To add or remove people from your lists:
 
 1. Click the **gear icon** drop down menu on a user's profile. 
-1. Select **Add or remove from lists**. (You don't need to be following a user to add them to your list, and you can also add people you have blocked or who have blocked you to your lists.) ![Screenshot.](http://i.imgur.com/kYI2JiD.png)
+1. Select **Add or remove from lists**. (You don't need to be following a user to add them to your list, and you can also add people you have blocked or who have blocked you to your lists.)  
+![Screenshot.](http://i.imgur.com/kYI2JiD.png)
 1. A pop-up will appear displaying your created lists. Check the lists you would like to add the user to.
-1. Each time you select a list, you can include a reason for adding the user to that list, or any other information you would like to share about them. Then click the **Save alert** button. ![Screenshot of pop-up showing optional alert description dialogue.](http://i.imgur.com/iFnGB18.png)
+1. Each time you select a list, you can include a reason for adding the user to that list, or any other information you would like to share about them. Then click the **Save alert** button.  
+![Screenshot of pop-up showing optional alert description dialogue.](http://i.imgur.com/iFnGB18.png)
 1. Once a user is added to a list, they can never be removed from it. Please be thoughtful with the information you share and put your own safety first.

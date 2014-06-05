@@ -23,7 +23,7 @@ A PAT-Twitter list is a curated group of Twitter users that can also display add
 ### To add or remove people from your lists:
 
 1. Click the **gear icon** drop down menu on a user's profile. 
-1. Select **Add or remove from lists**. (You don't need to be following a user to add them to your list, and you can also add people you have blocked or who have blocked you to your lists.)
+1. Select **Add or remove from lists**. (You don't need to be following a user to add them to your list, and you can also add people you have blocked or who have blocked you to your lists.) ![Screenshot.](http://i.imgur.com/kYI2JiD.png)
 1. A pop-up will appear displaying your created lists. Check the lists you would like to add the user to.
-1. Each time you select a list, you can include a reason for adding the user to that list, or any other information you would like to share about them. ![Screenshot of pop-up showing optional alert description dialogue.](http://i.imgur.com/iFnGB18.png)
+1. Each time you select a list, you can include a reason for adding the user to that list, or any other information you would like to share about them. Then click the **Save alert** button. ![Screenshot of pop-up showing optional alert description dialogue.](http://i.imgur.com/iFnGB18.png)
 1. Once a user is added to a list, they can never be removed from it. Please be thoughtful with the information you share and put your own safety first.

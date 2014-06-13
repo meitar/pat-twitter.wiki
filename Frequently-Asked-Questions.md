@@ -19,5 +19,5 @@ Additionally, there are many other important differences between the Predator Al
 * Predator Alert Tool for Twitter is decentralized (like Diaspora), whereas The Block Bot is centralized (like Facebook, or Twitter itself). [Learn more](http://days.maybemaimed.com/post/88430544325/i-see-you-writing-a-lot-about-how-important).
 * Every interaction with The Block Bot is public record, it has no privacy options. Predator Alert Tool for Twitter can be used in a public or truly private mode, granularly. "Private" means that *no one*, not even Twitter, is informed about your actions.
 * Using The Block Bot, moderators who are not you decide who you block. Using Predator Alert Tool for Twitter, you and you alone decide who you block.
-* The Block Bot is closed-source. Predator Alert Tool for Twitter's code base is not merely open source, but explicitly released into the public domain.
+* The Block Bot was not designed to be shared. Predator Alert Tool for Twitter's code base is not merely open source, but explicitly released into the public domain and explicitly designed to run in multiple computing environments.
 * The Block Bot is ideologically-driven (designed to create an echo chamber for a certain brand of pop feminism), whereas the Predator Alert Tool for Twitter is ideologically agnostic (you can use it for whatever purpose you choose).

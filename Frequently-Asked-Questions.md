@@ -1,4 +1,4 @@
-Predator Alert Tool for Twitter has a unique design that puts you in absolute control over your Twitter experience. Since most other tools are specifically designed to "give you a fish," rather than "teach you how to fish," Predator Alert Tool for Twitter is often misunderstood. Using this page, I hope to clarify some of the common misunderstandings (or, in some cases, deliberate misinterpretations) of how Predator Alert Tool for Twitter works.
+Predator Alert Tool for Twitter has a unique design that puts you in absolute control over your Twitter experience.
 
 ### What does Predator Alert Tool for Twitter do that, say, the "mute" feature of tools like TweetDeck don't?
 

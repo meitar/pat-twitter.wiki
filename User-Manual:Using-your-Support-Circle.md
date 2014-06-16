@@ -24,7 +24,7 @@ If you have not already done so, you need to create your Support Circle. After i
 ![Screenshot showing "My Support Circle" link from the gear icon.](http://i.imgur.com/4UhRHlM.png)
 1. The "My Support Circle" dialog will appear, allowing you to enter up to 6 trusted friends to add to your Support Circle:  
 ![Screenshot of "My Support Circle" dialog.](https://i.imgur.com/nDHfcQv.png)
-1. When you have entered your friends' Twitter screen names, click the **Save Support Circle* button.
+1. When you have entered your friends' Twitter screen names, click the **Save Support Circle** button.
 
 Once you have defined your Support Circle, you can ask for their help if you start to receive abusive tweets by clicking on the **Get help from your Support Circle** link in the **More** drop-down menu under every tweet:
 

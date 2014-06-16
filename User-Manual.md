@@ -10,6 +10,7 @@ Predator Alert Tool for Twitter adds a number of features and functions to the T
 ## Features and functions
 
 * [Using PAT Twitter Lists](./User-Manual:Using-PAT-Twitter-Lists)
+* [Using your Support Circle](./User-Manual:Using-your-Support-Circle)
 
 ## Still have questions?
 
